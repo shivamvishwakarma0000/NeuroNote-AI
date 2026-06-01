@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: 248 250 252;
+  --surface: 255 255 255;
+  --surface-muted: 239 243 248;
+  --text: 24 28 32;
+  --muted: 95 108 123;
+  --border: 216 222 230;
+  --primary: 37 87 214;
+  --primary-contrast: 255 255 255;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: 14 18 23;
+  --surface: 26 31 38;
+  --surface-muted: 35 42 51;
+  --text: 239 244 250;
+  --muted: 160 173 188;
+  --border: 60 70 82;
+  --primary: 112 155 255;
+  --primary-contrast: 10 14 18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: rgb(var(--background));
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background: rgb(var(--background));
+  color: rgb(var(--text));
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+::selection {
+  background: rgba(37, 87, 214, 0.22);
+}
+
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

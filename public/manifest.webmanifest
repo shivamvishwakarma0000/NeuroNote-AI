@@ -1,0 +1,18 @@
+{
+  "name": "NeuroNote AI",
+  "short_name": "NeuroNote",
+  "description": "Mobile-first AI notebook for notes, drawing, math, OCR, PDFs, and voice.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2557D6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
